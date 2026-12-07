@@ -15,6 +15,7 @@
 | **AI test-evidence agent** *(client work, private)* | A Claude Code agent that produced visual and numerical evidence of system behavior for a contract milestone, with every result manually checked for hallucinations |
 | **Technical-document RAG** *(private)* | Retrieval-augmented assistant with citations back to the sources, typical answers in under 5 seconds, and "I don't know" instead of guessing |
 | **Historical-archive tools** *(non-profit, private)* | Python tools that transcribed 324 handwritten journal pages, restored hundreds of photos, and answer questions through a local RAG |
+| **QRExperiments** *(non-profit, private)* | For the engineers in my teams, as practice in designing tests, these tools and examples mangle QR codes.|
 
 Client and non-profit code is private; I'm happy to walk through it or share access on request.
 
